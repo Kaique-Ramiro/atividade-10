@@ -1,0 +1,66 @@
+:root{
+background-position:center;
+background-attachment:fixed;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:2rem;
+transition:background-image 1s ease-in-out, filter 1s ease-in-out;
+}
+
+
+.container{
+width:100%; max-width:920px;
+background:linear-gradient(180deg, rgba(4,10,4,0.55), rgba(9,18,12,0.65));
+border-radius:16px; padding:2rem;
+box-shadow:0 10px 40px rgba(1,6,2,0.6);
+border:1px solid rgba(255,255,255,0.04);
+}
+
+
+header{text-align:center; margin-bottom:1rem;}
+header h1{font-family:'Uncial Antiqua'; font-size:2.7rem; margin:0;}
+
+
+form{width:100%; display:flex; gap:.75rem; justify-content:center;}
+input{
+flex:1; padding:.85rem 1rem;
+border-radius:10px; border:1px solid rgba(255,255,255,0.1);
+background:rgba(255,255,255,0.05);
+color:inherit; font-size:1rem;
+}
+button{
+padding:.9rem 1.2rem;
+border-radius:10px; border:none;
+background:linear-gradient(180deg, rgba(154,230,110,0.14), rgba(212,180,90,0.06));
+color:#eaf8e8; cursor:pointer; font-weight:700;
+letter-spacing:.6px;
+}
+
+
+#forestResponse{
+margin-top:1rem; min-height:72px;
+padding:1rem; border-radius:10px;
+background:var(--panel-bg);
+text-align:center; font-size:1.1rem;
+}
+
+
+@keyframes glow{
+0%{text-shadow:none; box-shadow:none;}
+50%{text-shadow:0 0 12px var(--accent); box-shadow:0 0 25px rgba(154,230,110,.25);}
+100%{text-shadow:none; box-shadow:none;}
+}
+.awakened{animation:glow 1.8s ease-in-out infinite; border:1px solid rgba(154,230,110,0.2);}
+
+
+@media(max-width:640px){
+form{flex-direction:column;}
+input,button{width:100%;}
+}
+body {
+  background-image: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1920');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
